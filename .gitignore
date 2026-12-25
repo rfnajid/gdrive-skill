@@ -1,0 +1,21 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Never commit OAuth credentials, tokens, or local environment secrets
+.env
+.env.*
+!.env.example
+!resources/env.example
+credentials.json
+client_secret*.json
+token.json
+
+# Temporary download artifacts & OS files
+*.gdrive.part
+.DS_Store
+Thumbs.db
