@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-Installs or links the google-drive skill into one or more AI CLI tools on Windows.
+Installs or links the gdrive-skill into one or more AI CLI tools on Windows.
 
 .EXAMPLE
 # Auto-detect installed AI CLIs and link the skill (uses NTFS junctions, no admin needed)
@@ -26,7 +26,7 @@ param(
 
 $ErrorActionPreference = "Stop"
 
-$SkillName = "google-drive"
+$SkillName = "gdrive-skill"
 $CanonicalSource = if ($SourceDir) {
     (Resolve-Path -LiteralPath $SourceDir).Path
 } else {
@@ -129,4 +129,4 @@ foreach ($tool in $Selected) {
 }
 
 Write-Host ""
-Write-Host "Installed google-drive skill for: $($Selected -join ', ')"
+Write-Host "Installed gdrive-skill for: $($Selected -join ', ')"

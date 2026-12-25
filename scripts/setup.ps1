@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-Creates a dedicated Python .venv for the google-drive skill and installs dependencies.
+Creates a dedicated Python .venv for gdrive-skill and installs dependencies.
 #>
 [CmdletBinding()]
 param(

@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Installs or symlinks the google-drive skill into one or more AI CLI tools (macOS/Linux).
+# Installs or symlinks the gdrive-skill into one or more AI CLI tools (macOS/Linux).
 # Usage:
 #   ./scripts/install.sh [--targets auto|all|agents,antigravity,gemini,claude,codex,copilot,cursor,windsurf,opencode]
 #                        [--mode link|copy] [--source <dir>] [--skip-setup] [--force]
 
-SKILL_NAME="google-drive"
+SKILL_NAME="gdrive-skill"
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 SOURCE_DIR="$(cd "${SCRIPT_DIR}/.." && pwd -P)"
 TARGETS="auto"
@@ -104,4 +104,4 @@ for tool in ${SELECTED}; do
 done
 
 echo ""
-echo "Installed google-drive skill for: ${SELECTED}"
+echo "Installed gdrive-skill for: ${SELECTED}"

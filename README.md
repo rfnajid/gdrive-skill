@@ -18,8 +18,8 @@ Works with **any AI CLI tool** that supports Agent Skills or shell commands:
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-url> google-drive-skill
-cd google-drive-skill
+git clone <your-repo-url> gdrive-skill
+cd gdrive-skill
 ```
 
 ### 2. Run the universal installer
@@ -50,15 +50,15 @@ powershell -ExecutionPolicy Bypass -File .\scripts\install.ps1 -Targets antigrav
 
 | Target | Installed Path |
 | :--- | :--- |
-| `agents` | `~/.agents/skills/google-drive` *(universal cross-agent standard)* |
-| `antigravity` | `~/.gemini/config/skills/google-drive` |
-| `gemini` | `~/.gemini/skills/google-drive` |
-| `claude` | `~/.claude/skills/google-drive` |
-| `codex` | `~/.codex/skills/google-drive` |
-| `copilot` | `~/.copilot/skills/google-drive` |
-| `cursor` | `~/.cursor/skills/google-drive` |
-| `windsurf` | `~/.codeium/windsurf/skills/google-drive` |
-| `opencode` | `~/.config/opencode/skills/google-drive` |
+| `agents` | `~/.agents/skills/gdrive-skill` *(universal cross-agent standard)* |
+| `antigravity` | `~/.gemini/config/skills/gdrive-skill` |
+| `gemini` | `~/.gemini/skills/gdrive-skill` |
+| `claude` | `~/.claude/skills/gdrive-skill` |
+| `codex` | `~/.codex/skills/gdrive-skill` |
+| `copilot` | `~/.copilot/skills/gdrive-skill` |
+| `cursor` | `~/.cursor/skills/gdrive-skill` |
+| `windsurf` | `~/.codeium/windsurf/skills/gdrive-skill` |
+| `opencode` | `~/.config/opencode/skills/gdrive-skill` |
 
 ### 3. Configure OAuth credentials & `GDRIVE_ROOT_FOLDER_ID`
 

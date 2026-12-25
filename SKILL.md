@@ -1,5 +1,5 @@
 ---
-name: google-drive
+name: gdrive-skill
 description: >-
   Upload, download, list, and manage files or folders with a personal Google Drive
   account via Google Drive API v3 Desktop OAuth, strictly confined to a single
